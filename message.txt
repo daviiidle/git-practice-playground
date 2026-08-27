@@ -2,3 +2,5 @@ Hello from the Git practice playground!
 
 Edit this file, then practice:
 git add, git commit, git push, and git pull.
+just type something please
+type more if you want
